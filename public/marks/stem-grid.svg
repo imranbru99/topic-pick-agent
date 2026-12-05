@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" role="img" aria-label="Pale stem grid">
+  <rect width="120" height="80" fill="#eef3ea"/>
+  <g stroke="#b7cbb8" stroke-width="1">
+    <path d="M0 20H120M0 40H120M0 60H120M20 0V80M40 0V80M60 0V80M80 0V80M100 0V80"/>
+  </g>
+  <rect x="60" y="20" width="20" height="20" fill="#f5c400"/>
+</svg>
